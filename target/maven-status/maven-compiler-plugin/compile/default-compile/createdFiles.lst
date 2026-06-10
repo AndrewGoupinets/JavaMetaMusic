@@ -1,0 +1,5 @@
+Helpers/DefinedMessages.class
+Entry/Entry.class
+Command/CommandHandler.class
+Metadata/Metadata.class
+Command/ReadCommandHandler.class
